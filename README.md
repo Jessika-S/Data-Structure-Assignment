@@ -10,7 +10,7 @@
 **Course Name**: Data Structures
 # **Assignment Description**
 
-This repository contains C programs based on fundamental Data Structure concepts such as Stack and Queue.
+This repository contains C programs based on Stack and Queue.
 
 # Programs Included
 1.Reverse a String using Stack
